@@ -1,0 +1,11 @@
+segment,transactions,frauds,fraud_rate,times_average
+Online without 3-D Secure,12746,588,0.0461,3.9
+Online with 3-D Secure,9925,129,0.013,1.1
+Card present,49951,205,0.0041,0.3
+Foreign acquirer,10337,467,0.0452,3.8
+Domestic acquirer,68431,472,0.0069,0.6
+Digital goods merchant,1849,129,0.0698,5.9
+Card used again within 10 minutes,1565,110,0.0703,5.9
+No use in the last 10 minutes,77203,829,0.0107,0.9
+"Night, 00:00 to 05:59",3760,100,0.0266,2.2
+Day,75008,839,0.0112,0.9
